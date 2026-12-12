@@ -16,7 +16,7 @@
 | 02 | الأميرة السحرية — *Magical Princess* | 3562120 | Unity Mono | 6.0 م.ب |
 | 03 | خمس قلوب تحت سقف واحد: الموسم الثاني — *Five Hearts Under One Roof S2* | 3731020 | Unity | 8.4 م.ب |
 | 04 | الحب في كل مكان — *Love Is All Around* | 2322560 | YuoGame | 13.7 م.ب |
-| 05 | بول × بيت — *BALL x PIT* | 2062430 | Unity | 7.9 م.ب |
+| 05 | بول × بيت — *BALL x PIT* | 2062430 | Unity | 53.6 م.ب |
 | 06 | الحب في الصيف — *Love In Summer* | 4767430 | Electron | 1.7 م.ب |
 | 07 | لعبة الشهرة II — *The Fame Game II* | 4870960 | Tauri / WebView2 | 3.5 م.ب |
 | 08 | ستاركلت: العصر الملتوّي — *STARCULT: Twisted Age* | 4517570 | Ren'Py | 0.8 م.ب |
@@ -26,6 +26,9 @@
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
+
+**05 — بول × بيت:** مثبّت واحد `BallPitArabicPatch.exe`، وتفاصيله ولقطاته وصفحة التحميل في
+[BALL-x-PIT-Arabic](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic).
 
 **11 — كول أوف خواريز:** مثبّت واحد، وتفاصيله ولقطاته وصفحة التحميل في
 [Call-of-Juarez-Gunslinger-Arabic](https://github.com/yumorgan34-netizen/Call-of-Juarez-Gunslinger-Arabic).
