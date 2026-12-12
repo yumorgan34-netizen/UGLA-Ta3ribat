@@ -1,0 +1,15 @@
+# حزم التعريب الكبيرة تُرفَع كـ Releases لا كملفات في المستودع
+*.zip
+*.7z
+*.rar
+*.exe
+*.msi
+
+# مخرجات بناء ونسخ احتياطية
+_UGLA_BACKUP/
+*.bak
+*.tmp
+build/
+dist/
+__pycache__/
+*.log
