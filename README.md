@@ -13,25 +13,47 @@
 | # | اللعبة | AppID | المحرك | حجم الحزمة |
 |---|---|---|---|---|
 | 01 | أمير المدرسة النسائية — *Ladies' School Prince* | 2786680 | Unity IL2CPP | 8.7 م.ب |
-| 02 | الأميرة السحرية — *Magical Princess* | 3562120 | Unity Mono | 6.0 م.ب |
-| 03 | خمس قلوب تحت سقف واحد: الموسم الثاني — *Five Hearts Under One Roof S2* | 3731020 | Unity | 8.4 م.ب |
-| 04 | الحب في كل مكان — *Love Is All Around* | 2322560 | YuoGame | 13.7 م.ب |
-| 05 | بول × بيت — *BALL x PIT* | 2062430 | Unity | 53.6 م.ب |
-| 06 | الحب في الصيف — *Love In Summer* | 4767430 | Electron | 1.7 م.ب |
-| 07 | لعبة الشهرة II — *The Fame Game II* | 4870960 | Tauri / WebView2 | 3.5 م.ب |
-| 08 | ستاركلت: العصر الملتوّي — *STARCULT: Twisted Age* | 4517570 | Ren'Py | 0.8 م.ب |
-| 09 | الولادة من جديد 2: أنهض وحدي — *Rebirth 2* | 3816120 | Unity (TMP) | 57.9 م.ب |
-| 10 | لعنة ريستهافن — *Curse of Resthaven* | 3796150 | Unity IL2CPP | 1.3 ج.ب |
-| 11 | كول أوف خواريز: الغانسلينغر — *Call of Juarez: Gunslinger* | 204450 | Techland | 22.8 م.ب |
+| 02 | الأميرة السحرية — *Magical Princess* | 3562120 | Unity Mono | 43.4 م.ب |
+| 03 | خمس قلوب تحت سقف واحد — *Five Hearts Under One Roof* | 3021100 | Unity | 64.3 م.ب |
+| 04 | خمس قلوب تحت سقف واحد: الموسم الثاني — *Five Hearts Under One Roof S2* | 3731020 | Unity | 46.3 م.ب |
+| 05 | الحب في كل مكان — *Love Is All Around* | 2322560 | YuoGame | 51.4 م.ب |
+| 06 | بول × بيت — *BALL x PIT* | 2062430 | Unity | 54.0 م.ب |
+| 07 | الحب في الصيف — *Love In Summer* | 4767430 | Electron | 1.7 م.ب |
+| 08 | لعبة الشهرة II — *The Fame Game II* | 4870960 | Tauri / WebView2 | 3.5 م.ب |
+| 09 | ستاركلت: العصر الملتوّي — *STARCULT: Twisted Age* | 4517570 | Ren'Py | 39.5 م.ب |
+| 10 | الولادة من جديد 2: أنهض وحدي — *Rebirth 2* | 3816120 | Unity (TMP) | 57.9 م.ب |
+| 11 | لعنة ريستهافن — *Curse of Resthaven* | 3796150 | Unity IL2CPP | 1.33 ج.ب |
+| 12 | روبوكويست — *Roboquest* | 692890 | Unreal | 40.5 م.ب |
+| 13 | ميليكي دليفري — *Milki Delivery* | 4259360 | Unity | 71.2 م.ب |
+| 14 | لوكد إن لوف: المكتب — *Locked in Love: The Office* | 4507410 | Unity | 89.1 م.ب |
+| 15 | هذه حربنا — *This War of Mine* | 282070 | Unity | 39.1 م.ب |
+| 16 | كول أوف خواريز: الغانسلينغر — *Call of Juarez: Gunslinger* | 204450 | Techland | 22.8 م.ب |
+| 17 | إمبر إكسبرس — *Ember Express* | 4522410 | Unity | 39.0 م.ب |
+| 18 | حرّاس المقابر ٢ — *Graveyard Keeper 2* | 4358690 | Unity | 38.1 م.ب |
+| 19 | بوكي غوديس شوت تريك — *PUKEY GODDESS SHOT TRICK* | — | Unreal | 38.2 م.ب |
+| 20 | ساكن البئر — *Well Dweller* | 3699590 | GameMaker | 387.7 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
 
-**05 — بول × بيت:** مثبّت واحد `BallPitArabicPatch.exe`، وتفاصيله ولقطاته وصفحة التحميل في
-[BALL-x-PIT-Arabic](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic).
+**صفحة مستقلة لكل لعبة** — التفاصيل واللقطات والتحميل:
 
-**11 — كول أوف خواريز:** مثبّت واحد، وتفاصيله ولقطاته وصفحة التحميل في
-[Call-of-Juarez-Gunslinger-Arabic](https://github.com/yumorgan34-netizen/Call-of-Juarez-Gunslinger-Arabic).
+[01](https://github.com/yumorgan34-netizen) · [02 الأميرة السحرية](https://github.com/yumorgan34-netizen/Magical-Princess-Arabic) ·
+[03](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-Arabic) ·
+[04](https://github.com/yumorgan34-netizen/Five-Hearts-Under-One-Roof-S2-Arabic) ·
+[05 الحب في كل مكان](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic) ·
+[06 بول × بيت](https://github.com/yumorgan34-netizen/BALL-x-PIT-Arabic) ·
+[09 ستاركلت](https://github.com/yumorgan34-netizen/STARCULT-Twisted-Age-Arabic) ·
+[11 لعنة ريستهافن](https://github.com/yumorgan34-netizen/Curse-of-Resthaven-Arabic) ·
+[12 روبوكويست](https://github.com/yumorgan34-netizen/Roboquest-Arabic) ·
+[13 ميليكي](https://github.com/yumorgan34-netizen/Milki-Delivery-Arabic) ·
+[14 لوكد إن لوف](https://github.com/yumorgan34-netizen/Locked-in-Love-Arabic) ·
+[15 هذه حربنا](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic) ·
+[16 كول أوف خواريز](https://github.com/yumorgan34-netizen/Call-of-Juarez-Gunslinger-Arabic) ·
+[17 إمبر إكسبرس](https://github.com/yumorgan34-netizen/Ember-Express-Arabic) ·
+[18 حرّاس المقابر ٢](https://github.com/yumorgan34-netizen/Graveyard-Keeper-2-Arabic) ·
+[19 بوكي غوديس](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic) ·
+[20 ساكن البئر](https://github.com/yumorgan34-netizen/Well-Dweller-Arabic).
 
 ## التثبيت
 
