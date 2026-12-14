@@ -35,6 +35,7 @@
 | 21 | بروتيتو — *Brotato* | 1942280 | Godot | 79.4 م.ب |
 | 22 | كورسير كوف — *Corsair Cove* | 1368140 | Unreal | 3.1 ج.ب |
 | 23 | هيل ميدن — *Hell Maiden* | 3372060 | Unity | 1.28 ج.ب |
+| 24 | سلالة القرون الوسطى — *Medieval Dynasty* | 1129580 | Unreal | 40.0 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -59,7 +60,8 @@
 [20 ساكن البئر](https://github.com/yumorgan34-netizen/Well-Dweller-Arabic) ·
 [21 بروتيتو](https://github.com/yumorgan34-netizen/Brotato-Arabic) ·
 [22 كورسير كوف](https://github.com/yumorgan34-netizen/Corsair-Cove-Arabic) ·
-[23 هيل ميدن](https://github.com/yumorgan34-netizen/Hell-Maiden-Arabic).
+[23 هيل ميدن](https://github.com/yumorgan34-netizen/Hell-Maiden-Arabic) ·
+[24 سلالة القرون الوسطى](https://github.com/yumorgan34-netizen/Medieval-Dynasty-Arabic).
 
 ## التثبيت
 
