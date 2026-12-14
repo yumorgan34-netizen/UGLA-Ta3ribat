@@ -33,6 +33,7 @@
 | 19 | بوكي غوديس شوت تريك — *PUKEY GODDESS SHOT TRICK* | — | Unreal | 38.2 م.ب |
 | 20 | ساكن البئر — *Well Dweller* | 3699590 | GameMaker | 387.7 م.ب |
 | 21 | بروتيتو — *Brotato* | 1942280 | Godot | 79.4 م.ب |
+| 22 | كورسير كوف — *Corsair Cove* | 1368140 | Unreal | 3.1 ج.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -55,7 +56,8 @@
 [18 حرّاس المقابر ٢](https://github.com/yumorgan34-netizen/Graveyard-Keeper-2-Arabic) ·
 [19 بوكي غوديس](https://github.com/yumorgan34-netizen/Pukey-Goddess-Shot-Trick-Arabic) ·
 [20 ساكن البئر](https://github.com/yumorgan34-netizen/Well-Dweller-Arabic) ·
-[21 بروتيتو](https://github.com/yumorgan34-netizen/Brotato-Arabic).
+[21 بروتيتو](https://github.com/yumorgan34-netizen/Brotato-Arabic) ·
+[22 كورسير كوف](https://github.com/yumorgan34-netizen/Corsair-Cove-Arabic).
 
 ## التثبيت
 
