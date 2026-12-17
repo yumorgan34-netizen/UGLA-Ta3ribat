@@ -36,6 +36,9 @@
 | 22 | كورسير كوف — *Corsair Cove* | 1368140 | Unreal | 3.1 ج.ب |
 | 23 | هيل ميدن — *Hell Maiden* | 3372060 | Unity | 1.28 ج.ب |
 | 24 | سلالة القرون الوسطى — *Medieval Dynasty* | 1129580 | Unreal | 40.0 م.ب |
+| 25 | *CRACK* | 4312190 | Unity | 60.4 م.ب |
+| 26 | حرّاس المقابر — *Graveyard Keeper* | 599140 | Unity | 39.0 م.ب |
+| 27 | الضجيج الوردي — *Pink Noise* | 2885810 | Unity | 207.8 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -61,7 +64,10 @@
 [21 بروتيتو](https://github.com/yumorgan34-netizen/Brotato-Arabic) ·
 [22 كورسير كوف](https://github.com/yumorgan34-netizen/Corsair-Cove-Arabic) ·
 [23 هيل ميدن](https://github.com/yumorgan34-netizen/Hell-Maiden-Arabic) ·
-[24 سلالة القرون الوسطى](https://github.com/yumorgan34-netizen/Medieval-Dynasty-Arabic).
+[24 سلالة القرون الوسطى](https://github.com/yumorgan34-netizen/Medieval-Dynasty-Arabic) ·
+[25 CRACK](https://github.com/yumorgan34-netizen/CRACK-Arabic) ·
+[26 حرّاس المقابر](https://github.com/yumorgan34-netizen/Graveyard-Keeper-Arabic) ·
+[27 الضجيج الوردي](https://github.com/yumorgan34-netizen/Pink-Noise-Arabic).
 
 ## التثبيت
 
