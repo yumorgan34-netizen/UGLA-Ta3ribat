@@ -40,6 +40,7 @@
 | 26 | حرّاس المقابر — *Graveyard Keeper* | 599140 | Unity | 39.0 م.ب |
 | 27 | الضجيج الوردي — *Pink Noise* | 2885810 | Unity | 207.8 م.ب |
 | 28 | بيت تسلا — *The House of Tesla* | 2738230 | Unity | 50.4 م.ب |
+| 29 | بوكس روم — *BOXROOM* | 4335460 | Unity | 38.7 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -69,7 +70,8 @@
 [25 CRACK](https://github.com/yumorgan34-netizen/CRACK-Arabic) ·
 [26 حرّاس المقابر](https://github.com/yumorgan34-netizen/Graveyard-Keeper-Arabic) ·
 [27 الضجيج الوردي](https://github.com/yumorgan34-netizen/Pink-Noise-Arabic) ·
-[28 بيت تسلا](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic).
+[28 بيت تسلا](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic) ·
+[29 بوكس روم](https://github.com/yumorgan34-netizen/BOXROOM-Arabic).
 
 ## التثبيت
 
