@@ -41,6 +41,10 @@
 | 27 | الضجيج الوردي — *Pink Noise* | 2885810 | Unity | 207.8 م.ب |
 | 28 | بيت تسلا — *The House of Tesla* | 2738230 | Unity | 50.4 م.ب |
 | 29 | بوكس روم — *BOXROOM* | 4335460 | Unity | 38.7 م.ب |
+| 30 | هوتلاين ميامي — *Hotline Miami* | 219150 | PhyreEngine | 79.8 م.ب |
+| 31 | نيدي غيرل أوفردوز — *NEEDY GIRL OVERDOSE* | 1451940 | Unity | 39.4 م.ب |
+| 32 | مايتاما ساندروك — *My Time at Sandrock* | 1084600 | Unity | 66.9 م.ب |
+| 33 | بينغ بونغ — *PengPong* | 2766910 | Unity | 1.6 ج.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -71,7 +75,11 @@
 [26 حرّاس المقابر](https://github.com/yumorgan34-netizen/Graveyard-Keeper-Arabic) ·
 [27 الضجيج الوردي](https://github.com/yumorgan34-netizen/Pink-Noise-Arabic) ·
 [28 بيت تسلا](https://github.com/yumorgan34-netizen/The-House-of-Tesla-Arabic) ·
-[29 بوكس روم](https://github.com/yumorgan34-netizen/BOXROOM-Arabic).
+[29 بوكس روم](https://github.com/yumorgan34-netizen/BOXROOM-Arabic) ·
+[30 هوتلاين ميامي](https://github.com/yumorgan34-netizen/Hotline-Miami-Arabic) ·
+[31 نيدي غيرل أوفردوز](https://github.com/yumorgan34-netizen/Needy-Girl-Overdose-Arabic) ·
+[32 مايتاما ساندروك](https://github.com/yumorgan34-netizen/My-Time-at-Sandrock-Arabic) ·
+[33 بينغ بونغ](https://github.com/yumorgan34-netizen/PengPong-Arabic).
 
 ## التثبيت
 
