@@ -45,6 +45,9 @@
 | 31 | نيدي غيرل أوفردوز — *NEEDY GIRL OVERDOSE* | 1451940 | Unity | 39.4 م.ب |
 | 32 | مايتاما ساندروك — *My Time at Sandrock* | 1084600 | Unity | 66.9 م.ب |
 | 33 | بينغ بونغ — *PengPong* | 2766910 | Unity | 1.6 ج.ب |
+| 34 | أسترال أسنت — *Astral Ascent* | 1280930 | Construct 3 | 38.3 م.ب |
+| 35 | بوكيت ميرور — *Pocket Mirror – Goldenertraum* | 1899060 | RPG Maker MZ | 39.9 م.ب |
+| 36 | أسترونير — *ASTRONEER* | 361420 | Unreal | 44.0 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -79,7 +82,10 @@
 [30 هوتلاين ميامي](https://github.com/yumorgan34-netizen/Hotline-Miami-Arabic) ·
 [31 نيدي غيرل أوفردوز](https://github.com/yumorgan34-netizen/Needy-Girl-Overdose-Arabic) ·
 [32 مايتاما ساندروك](https://github.com/yumorgan34-netizen/My-Time-at-Sandrock-Arabic) ·
-[33 بينغ بونغ](https://github.com/yumorgan34-netizen/PengPong-Arabic).
+[33 بينغ بونغ](https://github.com/yumorgan34-netizen/PengPong-Arabic) ·
+[34 أسترال أسنت](https://github.com/yumorgan34-netizen/Astral-Ascent-Arabic) ·
+[35 بوكيت ميرور](https://github.com/yumorgan34-netizen/Pocket-Mirror-Arabic) ·
+[36 أسترونير](https://github.com/yumorgan34-netizen/ASTRONEER-Arabic).
 
 ## التثبيت
 
