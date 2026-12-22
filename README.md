@@ -48,6 +48,8 @@
 | 34 | أسترال أسنت — *Astral Ascent* | 1280930 | Construct 3 | 38.3 م.ب |
 | 35 | بوكيت ميرور — *Pocket Mirror – Goldenertraum* | 1899060 | RPG Maker MZ | 39.9 م.ب |
 | 36 | أسترونير — *ASTRONEER* | 361420 | Unreal | 44.0 م.ب |
+| 37 | إنكريبتشن — *Inscryption* | 1092790 | Unity Mono | 39.3 م.ب |
+| 38 | كلاودسكريبَرز — *Cloudscrapers* | 3562200 | Unity IL2CPP | 39.5 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -85,7 +87,9 @@
 [33 بينغ بونغ](https://github.com/yumorgan34-netizen/PengPong-Arabic) ·
 [34 أسترال أسنت](https://github.com/yumorgan34-netizen/Astral-Ascent-Arabic) ·
 [35 بوكيت ميرور](https://github.com/yumorgan34-netizen/Pocket-Mirror-Arabic) ·
-[36 أسترونير](https://github.com/yumorgan34-netizen/ASTRONEER-Arabic).
+[36 أسترونير](https://github.com/yumorgan34-netizen/ASTRONEER-Arabic) ·
+[37 إنكريبتشن](https://github.com/yumorgan34-netizen/Inscryption-Arabic) ·
+[38 كلاودسكريبَرز](https://github.com/yumorgan34-netizen/Cloudscrapers-Arabic).
 
 ## التثبيت
 
