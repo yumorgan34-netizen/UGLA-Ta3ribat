@@ -39,7 +39,7 @@
 | 25 | *CRACK* | 4312190 | Unity | 60.4 م.ب |
 | 26 | حرّاس المقابر — *Graveyard Keeper* | 599140 | Unity | 39.0 م.ب |
 | 27 | الضجيج الوردي — *Pink Noise* | 2885810 | Unity | 207.8 م.ب |
-| 28 | بيت تسلا — *The House of Tesla* | 2738230 | Unity | 50.4 م.ب |
+| 28 | بيت تسلا — *The House of Tesla* | 2738230 | Unity | 50.6 م.ب |
 | 29 | بوكس روم — *BOXROOM* | 4335460 | Unity | 38.7 م.ب |
 | 30 | هوتلاين ميامي — *Hotline Miami* | 219150 | PhyreEngine | 79.8 م.ب |
 | 31 | نيدي غيرل أوفردوز — *NEEDY GIRL OVERDOSE* | 1451940 | Unity | 39.4 م.ب |
