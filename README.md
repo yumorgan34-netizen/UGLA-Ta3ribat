@@ -52,7 +52,8 @@
 | 38 | كلاودسكريبَرز — *Cloudscrapers* | 3562200 | Unity IL2CPP | 39.5 م.ب |
 | 39 | المفقودات — *Lost & Found: A This Bed We Made Story* | 4333200 | Unreal | 7.5 م.ب |
 | 40 | دنجن كلاولر — *Dungeon Clawler* | 2356780 | Unity Mono | 4.6 م.ب |
-| 41 | سوبرماركت الغرب القديم — *Wild West Supermarket Simulator* | 3690760 | Unity IL2CPP | 38.7 م.ب |
+| 41 | سوبرماركت الغرب القديم — *Wild West Supermarket Simulator* | 3690760 | Unity IL2CPP | 39.0 م.ب |
+| 42 | ألف ضعف من المقاومة — *1000xRESIST* | 1675830 | Unity IL2CPP | 100.2 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -95,7 +96,8 @@
 [38 كلاودسكريبَرز](https://github.com/yumorgan34-netizen/Cloudscrapers-Arabic) ·
 [39 المفقودات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic) ·
 [40 دنجن كلاولر](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic) ·
-[41 سوبرماركت الغرب القديم](https://github.com/yumorgan34-netizen/Wild-West-Supermarket-Simulator-Arabic).
+[41 سوبرماركت الغرب القديم](https://github.com/yumorgan34-netizen/Wild-West-Supermarket-Simulator-Arabic) ·
+[42 1000xRESIST](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic).
 
 ## التثبيت
 
