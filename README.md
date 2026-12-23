@@ -30,7 +30,7 @@
 | 16 | كول أوف خواريز: الغانسلينغر — *Call of Juarez: Gunslinger* | 204450 | Techland | 22.8 م.ب |
 | 17 | إمبر إكسبرس — *Ember Express* | 4522410 | Unity | 39.0 م.ب |
 | 18 | حرّاس المقابر ٢ — *Graveyard Keeper 2* | 4358690 | Unity | 38.1 م.ب |
-| 19 | بوكي غوديس شوت تريك — *PUKEY GODDESS SHOT TRICK* | — | Unreal | 38.2 م.ب |
+| 19 | بوكي غوديس شوت تريك — *PUKEY GODDESS SHOT TRICK* | — | Unreal | 0.7 م.ب |
 | 20 | ساكن البئر — *Well Dweller* | 3699590 | GameMaker | 387.7 م.ب |
 | 21 | بروتيتو — *Brotato* | 1942280 | Godot | 79.4 م.ب |
 | 22 | كورسير كوف — *Corsair Cove* | 1368140 | Unreal | 3.1 ج.ب |
@@ -47,10 +47,12 @@
 | 33 | بينغ بونغ — *PengPong* | 2766910 | Unity | 1.6 ج.ب |
 | 34 | أسترال أسنت — *Astral Ascent* | 1280930 | Construct 3 | 38.3 م.ب |
 | 35 | بوكيت ميرور — *Pocket Mirror – Goldenertraum* | 1899060 | RPG Maker MZ | 39.9 م.ب |
-| 36 | أسترونير — *ASTRONEER* | 361420 | Unreal | 44.0 م.ب |
+| 36 | أسترونير — *ASTRONEER* | 361420 | Unreal | 3.6 م.ب |
 | 37 | إنكريبتشن — *Inscryption* | 1092790 | Unity Mono | 39.3 م.ب |
 | 38 | كلاودسكريبَرز — *Cloudscrapers* | 3562200 | Unity IL2CPP | 39.5 م.ب |
-| 39 | المفقودات — *Lost & Found: A This Bed We Made Story* | 4333200 | Unreal | 44.5 م.ب |
+| 39 | المفقودات — *Lost & Found: A This Bed We Made Story* | 4333200 | Unreal | 7.5 م.ب |
+| 40 | دنجن كلاولر — *Dungeon Clawler* | 2356780 | Unity Mono | 4.6 م.ب |
+| 41 | سوبرماركت الغرب القديم — *Wild West Supermarket Simulator* | 3690760 | Unity IL2CPP | 38.7 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -91,7 +93,9 @@
 [36 أسترونير](https://github.com/yumorgan34-netizen/ASTRONEER-Arabic) ·
 [37 إنكريبتشن](https://github.com/yumorgan34-netizen/Inscryption-Arabic) ·
 [38 كلاودسكريبَرز](https://github.com/yumorgan34-netizen/Cloudscrapers-Arabic) ·
-[39 المفقودات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic).
+[39 المفقودات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic) ·
+[40 دنجن كلاولر](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic) ·
+[41 سوبرماركت الغرب القديم](https://github.com/yumorgan34-netizen/Wild-West-Supermarket-Simulator-Arabic).
 
 ## التثبيت
 
