@@ -50,6 +50,7 @@
 | 36 | أسترونير — *ASTRONEER* | 361420 | Unreal | 44.0 م.ب |
 | 37 | إنكريبتشن — *Inscryption* | 1092790 | Unity Mono | 39.3 م.ب |
 | 38 | كلاودسكريبَرز — *Cloudscrapers* | 3562200 | Unity IL2CPP | 39.5 م.ب |
+| 39 | المفقودات — *Lost & Found: A This Bed We Made Story* | 4333200 | Unreal | 44.5 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -89,7 +90,8 @@
 [35 بوكيت ميرور](https://github.com/yumorgan34-netizen/Pocket-Mirror-Arabic) ·
 [36 أسترونير](https://github.com/yumorgan34-netizen/ASTRONEER-Arabic) ·
 [37 إنكريبتشن](https://github.com/yumorgan34-netizen/Inscryption-Arabic) ·
-[38 كلاودسكريبَرز](https://github.com/yumorgan34-netizen/Cloudscrapers-Arabic).
+[38 كلاودسكريبَرز](https://github.com/yumorgan34-netizen/Cloudscrapers-Arabic) ·
+[39 المفقودات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic).
 
 ## التثبيت
 
