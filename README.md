@@ -49,11 +49,12 @@
 | 35 | بوكيت ميرور — *Pocket Mirror – Goldenertraum* | 1899060 | RPG Maker MZ | 39.9 م.ب |
 | 36 | أسترونير — *ASTRONEER* | 361420 | Unreal | 3.6 م.ب |
 | 37 | إنكريبتشن — *Inscryption* | 1092790 | Unity Mono | 39.3 م.ب |
-| 38 | كلاودسكريبَرز — *Cloudscrapers* | 3562200 | Unity IL2CPP | 39.5 م.ب |
+| 38 | كلاودسكريبَرز — *Cloudscrapers* | 3562200 | Unity IL2CPP | 0.3 م.ب |
 | 39 | المفقودات — *Lost & Found: A This Bed We Made Story* | 4333200 | Unreal | 7.5 م.ب |
 | 40 | دنجن كلاولر — *Dungeon Clawler* | 2356780 | Unity Mono | 4.6 م.ب |
 | 41 | سوبرماركت الغرب القديم — *Wild West Supermarket Simulator* | 3690760 | Unity IL2CPP | 39.0 م.ب |
 | 42 | ألف ضعف من المقاومة — *1000xRESIST* | 1675830 | Unity IL2CPP | 100.2 م.ب |
+| 43 | لا تخدعني، أيتها الحسناوات — *Don't FOOL ME, Beauties!* | 3516180 | Unity Mono | 1.8 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -97,7 +98,8 @@
 [39 المفقودات](https://github.com/yumorgan34-netizen/Lost-and-Found-Arabic) ·
 [40 دنجن كلاولر](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic) ·
 [41 سوبرماركت الغرب القديم](https://github.com/yumorgan34-netizen/Wild-West-Supermarket-Simulator-Arabic) ·
-[42 1000xRESIST](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic).
+[42 1000xRESIST](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic) ·
+[43 Don't FOOL ME, Beauties!](https://github.com/yumorgan34-netizen/Dont-Fool-Me-Beauties-Arabic).
 
 ## التثبيت
 
