@@ -58,6 +58,7 @@
 | 44 | إصلاحات الميزانية المحدودة — *Low-Budget Repairs* | 3167920 | Unity IL2CPP | 75.8 م.ب |
 | 45 | بحر النجوم — *Sea of Stars* | 1244090 | Unity IL2CPP | 77.5 م.ب |
 | 46 | رجال الحرب: فرقة الاقتحام 2 — *Men of War: Assault Squad 2* | 244450 | GEM 2 | 37.1 م.ب |
+| 47 | فول آوت: نيو فيغاس — *Fallout: New Vegas* | 22380 | Gamebryo | 41.4 م.ب |
 
 الحمّلات في صفحة **Releases**، وفي كل حزمة برنامج تثبيت بنقرة مزدوجة (`*.exe`) مع `README_AR.txt`،
 وبصمة الحزمة في `SHA256SUMS.txt`.
@@ -105,7 +106,8 @@
 [43 Don't FOOL ME, Beauties!](https://github.com/yumorgan34-netizen/Dont-Fool-Me-Beauties-Arabic) ·
 [44 Low-Budget Repairs](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic) ·
 [45 Sea of Stars](https://github.com/yumorgan34-netizen/Sea-of-Stars-Arabic) ·
-[46 Men of War: Assault Squad 2](https://github.com/yumorgan34-netizen/Men-of-War-Assault-Squad-2-Arabic).
+[46 Men of War: Assault Squad 2](https://github.com/yumorgan34-netizen/Men-of-War-Assault-Squad-2-Arabic). ·
+[47 Fallout: New Vegas](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic).
 
 ## التثبيت
 
