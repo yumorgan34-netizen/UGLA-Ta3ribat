@@ -55,6 +55,8 @@
 | 41 | سوبرماركت الغرب القديم — *Wild West Supermarket Simulator* | 3690760 | Unity IL2CPP | 39.0 م.ب |
 | 42 | ألف ضعف من المقاومة — *1000xRESIST* | 1675830 | Unity IL2CPP | 100.2 م.ب |
 | 43 | لا تخدعني، أيتها الحسناوات — *Don't FOOL ME, Beauties!* | 3516180 | Unity Mono | 1.8 م.ب |
+| 44 | إصلاحات الميزانية المحدودة — *Low-Budget Repairs* | 3167920 | Unity IL2CPP | 39.5 م.ب |
+| 45 | بحر النجوم — *Sea of Stars* | 1244090 | Unity IL2CPP | 41.1 م.ب |
 
 الحمّلات في صفحة **Releases**، وحزمة كل لعبة تحوي `README_AR.md` و`دليل_التثبيت.html`
 و`release.json` (بيان بصمات SHA-256 لكل ملف).
@@ -99,7 +101,9 @@
 [40 دنجن كلاولر](https://github.com/yumorgan34-netizen/Dungeon-Clawler-Arabic) ·
 [41 سوبرماركت الغرب القديم](https://github.com/yumorgan34-netizen/Wild-West-Supermarket-Simulator-Arabic) ·
 [42 1000xRESIST](https://github.com/yumorgan34-netizen/1000xRESIST-Arabic) ·
-[43 Don't FOOL ME, Beauties!](https://github.com/yumorgan34-netizen/Dont-Fool-Me-Beauties-Arabic).
+[43 Don't FOOL ME, Beauties!](https://github.com/yumorgan34-netizen/Dont-Fool-Me-Beauties-Arabic) ·
+[44 Low-Budget Repairs](https://github.com/yumorgan34-netizen/Low-Budget-Repairs-Arabic) ·
+[45 Sea of Stars](https://github.com/yumorgan34-netizen/Sea-of-Stars-Arabic).
 
 ## التثبيت
 
