@@ -60,6 +60,7 @@
 | 46 | رجال الحرب: فرقة الاقتحام 2 — *Men of War: Assault Squad 2* | 244450 | GEM 2 | 37.1 م.ب |
 | 47 | فول آوت: نيو فيغاس — *Fallout: New Vegas* | 22380 | Gamebryo | 41.4 م.ب |
 | 48 | أصداء ميستراليا — *Echoes of Mystralia* | 974480 | Unity IL2CPP | 257.6 م.ب |
+| 49 | عالم منفصل — *World Apart* | 4209920 | Unity IL2CPP | 153.2 م.ب |
 
 الحمّلات في صفحة **Releases**، وفي كل حزمة برنامج تثبيت بنقرة مزدوجة (`*.exe`) مع `README_AR.txt`،
 وبصمة الحزمة في `SHA256SUMS.txt`.
@@ -109,7 +110,8 @@
 [45 Sea of Stars](https://github.com/yumorgan34-netizen/Sea-of-Stars-Arabic) ·
 [46 Men of War: Assault Squad 2](https://github.com/yumorgan34-netizen/Men-of-War-Assault-Squad-2-Arabic). ·
 [47 Fallout: New Vegas](https://github.com/yumorgan34-netizen/Fallout-New-Vegas-Arabic) ·
-[48 أصداء ميستراليا](https://github.com/yumorgan34-netizen/Echoes-of-Mystralia-Arabic).
+[48 أصداء ميستراليا](https://github.com/yumorgan34-netizen/Echoes-of-Mystralia-Arabic) ·
+[49 عالم منفصل](https://github.com/yumorgan34-netizen/World-Apart-Arabic).
 
 ## التثبيت
 
