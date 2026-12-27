@@ -60,7 +60,7 @@
 | 46 | رجال الحرب: فرقة الاقتحام 2 — *Men of War: Assault Squad 2* | 244450 | GEM 2 | 37.1 م.ب |
 | 47 | فول آوت: نيو فيغاس — *Fallout: New Vegas* | 22380 | Gamebryo | 41.4 م.ب |
 | 48 | أصداء ميستراليا — *Echoes of Mystralia* | 974480 | Unity IL2CPP | 257.6 م.ب |
-| 49 | عالم منفصل — *World Apart* | 4209920 | Unity IL2CPP | 153.2 م.ب |
+| 49 | عالم منفصل — *World Apart* | 4209920 | Unity IL2CPP | 192.1 م.ب |
 
 الحمّلات في صفحة **Releases**، وفي كل حزمة برنامج تثبيت بنقرة مزدوجة (`*.exe`) مع `README_AR.txt`،
 وبصمة الحزمة في `SHA256SUMS.txt`.
