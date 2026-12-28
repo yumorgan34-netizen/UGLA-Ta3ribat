@@ -63,6 +63,8 @@
 | 49 | عالم منفصل — *World Apart* | 4209920 | Unity IL2CPP | 192.1 م.ب |
 | 50 | إلدست سولز — *Eldest Souls* | 1108590 | Unity Mono | 96.5 م.ب |
 | 51 | أماندا المغامرة 2 — *Amanda the Adventurer 2* | 2826800 | Unity IL2CPP | 42.9 م.ب |
+| 52 | سهول الملكة — *Queen's Domain* | 1799840 | Unreal Engine 4 | 39.6 م.ب |
+| 53 | أطفال العفن — *The Mildew Children* | 2420350 | Unity 2021.3 (Mono) | 55.6 م.ب |
 
 الحمّلات في صفحة **Releases**، وفي كل حزمة برنامج تثبيت بنقرة مزدوجة (`*.exe`) مع `README_AR.txt`،
 وبصمة الحزمة في `SHA256SUMS.txt`.
@@ -115,7 +117,9 @@
 [48 أصداء ميستراليا](https://github.com/yumorgan34-netizen/Echoes-of-Mystralia-Arabic) ·
 [49 عالم منفصل](https://github.com/yumorgan34-netizen/World-Apart-Arabic).
 [50 إلدست سولز](https://github.com/yumorgan34-netizen/Eldest-Souls-Arabic) ·
-[51 أماندا المغامرة 2](https://github.com/yumorgan34-netizen/Amanda-the-Adventurer-2-Arabic).
+[51 أماندا المغامرة 2](https://github.com/yumorgan34-netizen/Amanda-the-Adventurer-2-Arabic) ·
+[52 سهول الملكة](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic) ·
+[53 أطفال العفن](https://github.com/yumorgan34-netizen/The-Mildew-Children-Arabic).
 
 ## التثبيت
 
