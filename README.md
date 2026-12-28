@@ -61,7 +61,7 @@
 | 47 | فول آوت: نيو فيغاس — *Fallout: New Vegas* | 22380 | Gamebryo | 41.4 م.ب |
 | 48 | أصداء ميستراليا — *Echoes of Mystralia* | 974480 | Unity IL2CPP | 257.6 م.ب |
 | 49 | عالم منفصل — *World Apart* | 4209920 | Unity IL2CPP | 192.1 م.ب |
-| 50 | إلدست سولز — *Eldest Souls* | 1108590 | Unity Mono | 96.5 م.ب |
+| 50 | إلدست سولز — *Eldest Souls* | 1108590 | Unity Mono | 97.0 م.ب |
 | 51 | أماندا المغامرة 2 — *Amanda the Adventurer 2* | 2826800 | Unity IL2CPP | 42.9 م.ب |
 | 52 | سهول الملكة — *Queen's Domain* | 1799840 | Unreal Engine 4 | 39.6 م.ب |
 | 53 | أطفال العفن — *The Mildew Children* | 2420350 | Unity 2021.3 (Mono) | 55.6 م.ب |
