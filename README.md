@@ -66,6 +66,8 @@
 | 52 | سهول الملكة — *Queen's Domain* | 1799840 | Unreal Engine 4 | 39.6 م.ب |
 | 53 | أطفال العفن — *The Mildew Children* | 2420350 | Unity 2021.3 (Mono) | 55.6 م.ب |
 | 54 | الفضائي: العزلة — *Alien: Isolation* | — (Epic Games) | Cathode Engine | 43.0 م.ب |
+| 55 | ترميم الألعاب المريحة — *Cozy Game Restoration* | 3581230 | Unity 2022.3 (Mono) | 37.6 م.ب |
+| 56 | دولوك تاون — *Doloc Town* | 2285550 | Unity 2021.3 (Mono) | 60.3 م.ب |
 
 الحمّلات في صفحة **Releases**، وفي كل حزمة برنامج تثبيت بنقرة مزدوجة (`*.exe`) مع `README_AR.txt`،
 وبصمة الحزمة في `SHA256SUMS.txt`.
@@ -121,7 +123,9 @@
 [51 أماندا المغامرة 2](https://github.com/yumorgan34-netizen/Amanda-the-Adventurer-2-Arabic) ·
 [52 سهول الملكة](https://github.com/yumorgan34-netizen/Queens-Domain-Arabic) ·
 [53 أطفال العفن](https://github.com/yumorgan34-netizen/The-Mildew-Children-Arabic) ·
-[54 الفضائي: العزلة](https://github.com/yumorgan34-netizen/Alien-Isolation-Arabic).
+[54 الفضائي: العزلة](https://github.com/yumorgan34-netizen/Alien-Isolation-Arabic) ·
+[55 ترميم الألعاب المريحة](https://github.com/yumorgan34-netizen/Cozy-Game-Restoration-Arabic) ·
+[56 دولوك تاون](https://github.com/yumorgan34-netizen/Doloc-Town-Arabic).
 
 ## التثبيت
 
