@@ -66,7 +66,7 @@
 | 52 | سهول الملكة — *Queen's Domain* | 1799840 | Unreal Engine 4 | 39.6 م.ب |
 | 53 | أطفال العفن — *The Mildew Children* | 2420350 | Unity 2021.3 (Mono) | 55.6 م.ب |
 | 54 | الفضائي: العزلة — *Alien: Isolation* | — (Epic Games) | Cathode Engine | 43.0 م.ب |
-| 55 | ترميم الألعاب المريحة — *Cozy Game Restoration* | 3581230 | Unity 2022.3 (Mono) | 37.6 م.ب |
+| 55 | ترميم الألعاب المريحة — *Cozy Game Restoration* | 3581230 | Unity 2022.3 (Mono) | 37.7 م.ب |
 | 56 | دولوك تاون — *Doloc Town* | 2285550 | Unity 2021.3 (Mono) | 60.3 م.ب |
 
 الحمّلات في صفحة **Releases**، وفي كل حزمة برنامج تثبيت بنقرة مزدوجة (`*.exe`) مع `README_AR.txt`،
