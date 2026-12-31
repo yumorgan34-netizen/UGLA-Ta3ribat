@@ -138,6 +138,7 @@
 | 56 | دولوك تاون — *Doloc Town* | 2285550 | Unity 2021.3 (Mono) | 60.3 م.ب |
 | 57 | دريدمور — *DREADMOOR* | 3629430 | Unreal Engine 5 | 44.9 م.ب |
 | 58 | المشاكل الصغيرة — *Little Problems* | 2653470 | Unity 6 (IL2CPP) | 76.9 م.ب |
+| 59 | سكريتشي سكراتشي — *Scritchy Scratchy* | 3948120 | Unity 6 (IL2CPP) | 75.7 م.ب |
 
 
 
@@ -254,7 +255,9 @@
 
 [56 دولوك تاون](https://github.com/yumorgan34-netizen/Doloc-Town-Arabic) ·
 [57 دريدمور](https://github.com/yumorgan34-netizen/Dreadmoor-Arabic) ·
-[58 المشاكل الصغيرة](https://github.com/yumorgan34-netizen/Little-Problems-Arabic).
+[58 المشاكل الصغيرة](https://github.com/yumorgan34-netizen/Little-Problems-Arabic) ·
+
+[59 سكريتشي سكراتشي](https://github.com/yumorgan34-netizen/Scritchy-Scratchy-Arabic).
 
 
 
