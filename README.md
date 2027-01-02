@@ -286,6 +286,16 @@
 
 | 62 | ذا سكاورينغ — *The Scouring* | 3338950 | Scouring Engine | 224.0 م.ب |
 
+| 63 | وارهامر سرفايفرز — *Warhammer Survivors* | 3669620 | Unity 6 (IL2CPP) | 76.1 م.ب |
+
+| 64 | فانغارد إكسايلز — *Vanguard Exiles* | 2745490 | Unity 6 (IL2CPP) | 76.3 م.ب |
+
+| 65 | بروبابلي ستولن — *Probably Stolen* | 4348910 | Unity 2021.3 (Mono) | 38.2 م.ب |
+
+| 66 | ذا ماسنجر — *The Messenger* | 764790 | Unity 2017.4 (Mono) | 37.6 م.ب |
+
+| 67 | بيهاند ذا فريم: ذا فاينست سينيري — *Behind the Frame: The Finest Scenery* | 1634150 | Unity 2019.4 (IL2CPP) | 79.0 م.ب |
+
 
 
 
@@ -528,7 +538,17 @@
 
 [61 هيلا: الفئران والسحر](https://github.com/yumorgan34-netizen/Hela-of-Mice-and-Magic-Arabic) ·
 
-[62 ذا سكاورينغ](https://github.com/yumorgan34-netizen/The-Scouring-Arabic).
+[62 ذا سكاورينغ](https://github.com/yumorgan34-netizen/The-Scouring-Arabic) ·
+
+[63 وارهامر سرفايفرز](https://github.com/yumorgan34-netizen/Warhammer-Survivors-Arabic) ·
+
+[64 فانغارد إكسايلز](https://github.com/yumorgan34-netizen/Vanguard-Exiles-Arabic) ·
+
+[65 بروبابلي ستولن](https://github.com/yumorgan34-netizen/Probably-Stolen-Arabic) ·
+
+[66 ذا ماسنجر](https://github.com/yumorgan34-netizen/The-Messenger-Arabic) ·
+
+[67 بيهاند ذا فريم: ذا فاينست سينيري](https://github.com/yumorgan34-netizen/Behind-the-Frame-Arabic).
 
 
 
